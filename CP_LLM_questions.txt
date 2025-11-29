@@ -1,0 +1,6 @@
+﻿“Does the paper address policies or governance in fisheries, forestry, water rights, or other extractive/common-pool resource industries in a way that is related to resource ownership, allocation, or economic regulation?”,
+“Does the paper discuss distributional outcomes, defined as economic distributional outcomes including income distribution, quotas, harvest, or property rights allocations, equity, employment, wages, or remunerations?”,
+“Does the paper approach the topic from a resource economics or policy perspective, and not purely biological, ecological, technical, theoretical, or literature review perspective?”,
+“If you answer ‘yes’ to all three of these questions, answer ‘yes’ to keeping the paper, otherwise answer ‘no’.”,
+"What sector does this paper discuss? Answer 'fisheries' if it discusses fisheries, answer 'other' otherwise.",
+"What is your rationale for your answer?"
